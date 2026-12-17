@@ -22,7 +22,7 @@ pipeline {
     { 
         steps 
         { 
-            sh 'checkov -d lab4-iac --framework trraform --compact --check CKV_AZURE_10,CKV_AZURE_190,CKV_AZURE_59' 
+            sh 'checkov -d lab4-iac --framework terraform --compact --check CKV_AZURE_10,CKV_AZURE_190,CKV_AZURE_59' 
         } 
     } 
     stage('Plan')     
